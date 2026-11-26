@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mondrian Project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: rgb(245, 252, 225);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+            font-family: "Josefin Sans", sans-serif;    
+            margin: 20px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: clamp(24px, 6vw, 40px);
+            letter-spacing: clamp(2px, 1vw, 5px);
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        p{
+            font-size: clamp(10px, 2vw, 16px);
+            text-align: center;
+            font-weight:50;
+            font-style: italic;
+            margin-bottom: 10px;
+            margin-top : 4px;
+        }
+
+        .container {
+            display: grid;
+            width: min(400px, 100%);         /*min() دالة بتاخد قيمتين (أو أكتر) وبترجع الأصغر منهم.
+                                            90vw يعني 90% من عرض الشاشة (vw = viewport width، و1vw = 1% من عرض الشاشة).
+                                            600px هو الحد الأقصى اللي بدنا ياه.*/
+            aspect-ratio: 292 / 304; /*العرض 300، والنسبة 1 لـ 1"، فالارتفاع بيطلع 300 تلقائياً (مربع).*/
+            grid-template-columns: 18fr 36fr 52fr 66fr 64fr 21fr 23fr;  /*هيك بصير الموقع respnosive*/
+            grid-template-rows: 18fr 30fr 26fr 57fr 47fr 44fr 21fr 22fr 23fr;  /*معناها "حصة". أنا حطيت نفس أرقامك بس بـ fr، فالنسب بين الخلايا بتضل نفسها بأي حجم.*/
+            gap: 2px;
+            background-color: black;
+            border: 1px solid;
+            }
+
+
+        .item {
+            background-color: white;
+        }
+
+        .a{
+            grid-row: span 3;
+            background-color: black;
+        }    
+
+        .b{
+            grid-column: 2 / 4;
+            background-color: rgb(197, 196, 196);
+        }
+        
+        .l {
+            grid-row : span 2;
+        }
+
+        .c {
+            grid-row : span 2;
+            background-color: rgb(197, 196, 196);
+        }
+
+        .d {
+            grid-column: span 2;
+            grid-row : span 3;
+            background-color: yellow;
+        }
+
+        .e{
+            grid-area: 2 / 2/ 4 /3 ;
+            background-color: red;
+        }
+
+        .l1{
+            grid-column-start: auto;
+            grid-column-end: 4;
+            grid-row-start : 2;
+            grid-row-end: 4;
+        }
+
+        .f{
+            grid-row : span 1;
+            background-color: yellow;
+        }
+
+        .g{
+            background-color: rgba(16, 16, 187);
+        }
+
+        .l2 {
+            grid-row : span 2;
+        }
+
+
+         .h{
+            grid-column: span 2;
+            background-color: rgba(16, 16, 187);
+         }   
+
+         .i{
+            background-color: yellow;
+        }
+
+        .j {
+            grid-column: 5 / 6;
+            grid-row : 4 / 5;
+            background-color: rgb(197, 196, 196);
+        }
+
+        .k{
+            grid-column: 6 / 7;
+            grid-row: 4 / 7;
+             background-color: red;
+        }
+
+        .l3{
+            grid-row : span 3;
+        }
+
+        .m{
+            grid-column: span 2;
+            background-color: black;
+        }
+
+        .l4 {
+            grid-area: 5 / 4 / 6 / 5;
+        }
+
+        .n{
+            grid-area: 5 / 5 / 7 / 6;
+            background-color: black;
+        }
+
+        .o{
+            grid-column: span 2;
+            grid-row: span 2;
+            background-color: rgb(197, 196, 196);
+        }
+
+        .p{
+            background-color: red;
+            grid-row: span 3;
+        }
+
+        .l5 {
+            grid-area: 6 / 4 / 7 / 5;
+        }
+
+        .q{
+            background-color: rgba(16, 16, 187);
+            grid-row: span 2;
+        }
+
+        .r{
+            background-color: yellow;
+            grid-row: span 2;
+        }
+
+        .l6 {
+            grid-row: span 3;
+            grid-column : span 2;
+        }
+
+        .l7{
+            grid-area : 8 / 1 / 10 / 3;
+        }
+
+        .s{
+            grid-column: span 2;
+            background-color: black;
+        }
+
+        .t{
+            background-color: rgb(197, 196, 196);
+        }
+       
+
+        .footer-top {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            font-size: clamp(10px, 2vw, 14px);
+            margin: 10px;
+        }
+
+       .credit {
+        color:rgb(135, 32, 32);
+         font-size: clamp(10px, 1.8vw, 12px);
+        text-align: center;
+        }
+
+        .original-link {
+            color: #90a6ff;
+            margin-left: 8px;           /* مسافة بين النص والرابط */
+        }
+    </style>
+</head>
+
+
+<body>
+    <h1> MONDRIAN</h1>
+      <p>Composition A<br><span class="year">1920</span></p>        
+        <div class="container">
+            <div class="item a"></div>
+            <div class="item b"></div>
+            <div class="item l"></div>
+            <div class="item c"></div>
+            <div class="item d"></div>
+            <div class="item e"></div>
+            <div class="item l1"></div>
+            <div class="item f"></div>
+            <div class="item g"></div>
+            <div class="item l2"></div>
+            <div class="item h"></div>
+            <div class="item i"></div>
+            <div class="item j"></div>
+            <div class="item k"></div>
+            <div class="item l3"></div>
+            <div class="item m"></div>
+            <div class="item l4"></div>
+            <div class="item n"></div>
+            <div class="item o"></div>
+            <div class="item p"></div>
+            <div class="item l5"></div>
+            <div class="item q"></div>
+            <div class="item r"></div>
+            <div class="item l6"></div>
+            <div class="item l7"></div>
+            <div class="item s"></div>
+            <div class="item t"></div>
+            
+        </div>
+
+
+<footer>
+    <div class="footer-top">
+        <span>BAUHAUS GRAND MASTERS COLLECTION</span>
+        <span>JUBILÄUM 1919–2019</span>
+        <br>
+    </div>
+  <p class="credit">
+        Mit HTML und CSS umgesetzt von Ranim Khallouf.
+        <a class="original-link" href="./MNP014-CompositionA.webp">Originalbild ansehen</a>
+    </p>
+</footer>
+
+</body>
+
+
+</html>
