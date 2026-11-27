@@ -1,31 +1,41 @@
-# Mondrian-Projekt
-In diesem Projekt habe ich das Gemälde „Composition A“ von
-Piet Mondrian mit HTML und CSS nachgebaut.
+# Mondrian – CSS Art Project
 
+## Projektbeschreibung
 
-### Ziel:
-Mein Ziel war es, meine Kenntnisse in **CSS Grid und Flexbox** zu verbessern und neue Möglichkeiten für responsives Design
-kennenzulernen:
+In diesem Projekt habe ich das Kunstwerk „Composition A“ (1920) von Piet Mondrian ausschließlich mit HTML und CSS nachgebaut.
 
-- `min()`: flexible Breite mit einer Obergrenze
-- `clamp()`: anpassbare Schriftgrößen innerhalb fester Grenzen
-- `aspect-ratio`: festes Verhältnis zwischen Breite und Höhe
+Mein Ziel war es, meine Kenntnisse im Bereich Frontend-Entwicklung zu vertiefen und ein responsives Layout ohne JavaScript zu erstellen.
 
-### Umsetzung
-Zuerst habe ich die HTML-Struktur mit Überschrift, Werktitel und Jahreszahl erstellt. Danach habe ich ein Raster mit
-**sieben Spalten und neun Zeilen** aufgebaut.
+## Verwendete Technologien
 
-Mit `grid-column`, `grid-row` und `grid-area` habe ich die Position und Ausdehnung der Farbflächen festgelegt.
-Ein schwarzer Hintergrund und **`gap`** bilden die schwarzen Linien zwischen den Flächen.
+- HTML5
+- CSS3
+- CSS Grid
+- Flexbox
+- Responsive Webdesign
+- Google Fonts
 
-Mit Flexbox habe ich die Inhalte der Seite untereinander angeordnet und zentriert. Die Texte im Footer habe ich nebeneinander platziert. Zum Schluss habe ich meinen Namen
-und einen Link zum Originalbild ergänzt.
+## Umsetzung
 
-### Herausforderung und Lösung
-Die größte Herausforderung war das responsive Design.
-Anfangs hatten die Spalten und Zeilen feste Größen in `px`.
-Ich habe diese durch `fr` ersetzt, damit sich der verfügbare
-Platz proportional verteilt. Zusätzlich habe ich mit `min()` eine flexible Gesamtbreite festgelegt und mit `aspect-ratio` das Seitenverhältnis beibehalten.
+Das Kunstwerk besteht aus einem CSS-Grid mit sieben Spalten und neun Zeilen. Die Farbflächen wurden mithilfe von `grid-column`, `grid-row` und `grid-area` positioniert.
 
-### Was ich gelernt habe
-Ich habe gelernt, ein Layout mit Grid aufzubauen, Elemente mit Flexbox anzuordnen und feste sowie flexible Größen gezielt einzusetzen.
+Für die Anordnung und Zentrierung der Seitenelemente habe ich Flexbox verwendet.
+
+## Herausforderungen und Lösungen
+
+Die größte Herausforderung war die responsive Gestaltung des Kunstwerks. Um das Layout flexibel zu gestalten, habe ich feste Pixelgrößen durch proportionale `fr`-Einheiten ersetzt.
+
+Zusätzlich habe ich folgende CSS-Eigenschaften und Funktionen eingesetzt:
+
+- `min()` – flexible Breite mit einer Obergrenze
+- `clamp()` – responsive Schriftgrößen
+- `aspect-ratio` – Beibehaltung des Seitenverhältnisses
+- `gap` – Abstände zwischen den Farbflächen
+
+## Was ich gelernt habe
+
+Durch dieses Projekt habe ich mein Verständnis für CSS Grid, Flexbox und responsive Layouts verbessert. Außerdem habe ich gelernt, eine visuelle Vorlage selbstständig in HTML und CSS umzusetzen.
+
+## Inspiration
+
+Piet Mondrian – Composition A (1920)
